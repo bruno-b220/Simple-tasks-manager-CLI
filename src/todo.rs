@@ -8,7 +8,7 @@ pub mod lib {
     use std::io::BufReader;
     use std::io::{BufWriter, Write};
 
-    static FILE_PATH: &str = "storage/tasks.txt";
+    static FILE_PATH: &str = "tasks.txt";
 
     pub struct Todo {
         pub tasks: HashMap<u32, Task>
