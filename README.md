@@ -1,3 +1,5 @@
 ### Simple App Todo CLI
 
-wip.
+a simple app Todo CLI with zero depedencies.
+
+### Wip
